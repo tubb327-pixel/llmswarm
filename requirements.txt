@@ -1,0 +1,12 @@
+accelerate
+fastapi
+gradio==6.28.0
+cryptography>=44,<46
+google-auth-oauthlib>=1.2,<2
+huggingface_hub
+requests>=2.31,<3
+spaces
+stripe>=12,<15
+torch
+transformers>=4.48
+uvicorn

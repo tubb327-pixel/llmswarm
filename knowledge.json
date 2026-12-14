@@ -1,0 +1,137 @@
+{
+  "faqs": [
+    {
+      "q": "How do I book an appointment?",
+      "a": "To book: prepare reference images, approximate size in inches, and placement. Use the shop's listed scheduling or contact options to discuss appointment availability. Deposit payments must use TatBot's secure online checkout. {{contact}}",
+      "tags": [
+        "book",
+        "appointment",
+        "schedule",
+        "deposit",
+        "how"
+      ]
+    },
+    {
+      "q": "How much is the deposit?",
+      "a": "{{deposit_policy}}",
+      "tags": [
+        "deposit",
+        "price",
+        "cost",
+        "how much",
+        "pay"
+      ]
+    },
+    {
+      "q": "Do you take walk-ins?",
+      "a": "Ask the shop whether walk-ins are available. If shop hours are listed, they are: {{hours}} {{contact}}",
+      "tags": [
+        "walk",
+        "walk-in",
+        "walkin",
+        "same day",
+        "today",
+        "availability"
+      ]
+    },
+    {
+      "q": "What info do you need from me?",
+      "a": "Please prepare: 1) Reference images, 2) An estimated size in inches (a dollar bill is about 2.5 x 6 inches; an ID card is about 2 x 3.5 inches), and 3) Placement on the body. Use the shop's listed scheduling or contact options to discuss appointment availability. Deposit payments must use TatBot's secure online checkout. {{contact}}",
+      "tags": [
+        "info",
+        "images",
+        "size",
+        "placement",
+        "what",
+        "need",
+        "reference"
+      ]
+    },
+    {
+      "q": "Can I see my art ahead of time? / Price estimate?",
+      "a": "The artist draws from your references. We do NOT send artwork prior to appointment, but you can request small changes at appointment time. We can only give rough estimates over chat/email \u2014 final cost is set at appointment. Tell us size + color amount + budget and we'll give a range.",
+      "tags": [
+        "art",
+        "draw",
+        "preview",
+        "price",
+        "estimate",
+        "cost",
+        "budget"
+      ]
+    },
+    {
+      "q": "Do you do cover-ups?",
+      "a": "Yes. Cover-ups need enough dark shading and usually must be at least 2x the size of the old piece. Send images of your idea + photo of existing tattoo. We recommend a free consultation first to plan sessions, time and cost.",
+      "tags": [
+        "cover",
+        "coverup",
+        "cover-up",
+        "old tattoo"
+      ]
+    },
+    {
+      "q": "Do you do piercings?",
+      "a": "Sorry, we don't do piercings.",
+      "tags": [
+        "piercing",
+        "piercings",
+        "pierce",
+        "nose ring",
+        "earring"
+      ]
+    },
+    {
+      "q": "What is aftercare?",
+      "a": "Keep the clear bandage on for 8-24 hours. Remove it in the shower if it leaks. Wash gently with unscented soap, pat dry, and apply a thin layer of unscented water-based lotion 2-3 times a day for about 2 weeks. Avoid petroleum/oil products, soaking/swimming/hot tubs, and picking or scratching. Follow the artist's instructions and use the shop's listed contact options with concerns. {{contact}}",
+      "tags": [
+        "aftercare",
+        "heal",
+        "bandage",
+        "lotion",
+        "care"
+      ]
+    },
+    {
+      "q": "Group / tattoo party?",
+      "a": "For a group request, prepare each person's name and contact details, reference images, custom details, size, and placement. Ask the shop about scheduling. Deposit payments must use TatBot's secure online checkout. {{contact}}",
+      "tags": [
+        "group",
+        "party",
+        "friends",
+        "multiple"
+      ]
+    },
+    {
+      "q": "Gift / surprise tattoo for someone else?",
+      "a": "For a surprise tattoo, confirm the recipient's design preferences before booking and ask the shop about gift certificates and booking terms. {{contact}}",
+      "tags": [
+        "gift",
+        "surprise",
+        "certificate",
+        "friend"
+      ]
+    },
+    {
+      "q": "Scar / surgery cover (mastectomy, tummy tuck, amputation)?",
+      "a": "Scars must be fully healed \u2014 minimum 1 year, ideally 2-5 years for deep surgical scars. Scar takes ink differently (detail may blur, texture remains). Start with a free consultation so artist can assess. Send style/content ideas first.",
+      "tags": [
+        "scar",
+        "surgery",
+        "mastectomy",
+        "heal"
+      ]
+    },
+    {
+      "q": "Not sure what I want?",
+      "a": "Share a few style or subject ideas with the shop, then ask about a consultation. If shop hours are listed, they are: {{hours}} {{contact}}",
+      "tags": [
+        "unsure",
+        "idea",
+        "consult",
+        "design",
+        "help"
+      ]
+    }
+  ]
+}
